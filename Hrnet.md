@@ -29,3 +29,8 @@ Total Blocking Time [https://web.dev/lighthouse-total-blocking-time/?utm_source=
 Somme en millisecondes de toutes les périodes entre le First Contentful Paint et le Time to Interactive, lorsque la durée de la tâche a dépassé 50ms.
 
 TBT mesure le temps total pendant lequel une page est bloquée pour répondre aux entrées de l'utilisateur, telles que les clics de souris, les pressions sur l'écran ou les pressions sur le clavier. La somme est calculée en ajoutant la partie bloquante de toutes les tâches longues entre First Contentful Paint et Time to Interactive . Toute tâche qui s'exécute pendant plus de 50 ms est une tâche longue. La durée après 50 ms est la partie de blocage. Par exemple, si Lighthouse détecte une tâche longue de 70 ms, la partie bloquante sera de 20 ms.
+
+## dareboost
+
+[old jquery version](https://www.dareboost.com/fr/report/a_361fbad3673b86c1008abe959?reportIds=a_361fbad3673b86c1008abe959)
+[https://www.dareboost.com/fr/report/a_161fbd9e4826248590158b163?reportIds=a_161fbd9e4826248590158b163](new react version)
