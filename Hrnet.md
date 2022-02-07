@@ -34,6 +34,7 @@ TBT mesure le temps total pendant lequel une page est bloquée pour répondre au
 
 
 [old jquery version](https://www.dareboost.com/fr/report/a_161fbd9e4826248590158b163?reportIds=a_161fbd9e4826248590158b163)
+
 [new react version](https://www.dareboost.com/fr/report/a_361fbad3673b86c1008abe959?reportIds=a_361fbad3673b86c1008abe959)
 
 display time are almost equal, complet displaye take 0.17s more, especially because of firestore queries, manifest.json file loading
